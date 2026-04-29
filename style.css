@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta Nourhen Nakouaa="viewport" 
+  <"width=device-width, initial-scale=1.0">
+  <title>CV Nourhen Nakouaa</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+    h1, h2 {
+      color: #2c3e50;
+    }
+    .section {
+      margin-bottom: 25px;
+    }
+    .section h2 {
+      border-bottom: 2px solid #2c3e50;
+      padding-bottom: 5px;
+    }
+    ul {
+      list-style-type: square;
+      margin-left: 20px;
+    }
+    .contact {
+      background-color: #ecf0f1;
+      padding: 15px;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Nourhen Nakouaa [Nakouaa]</h1>
+  <div class="contact">
+    <p><strong>Adresse :</strong> Bouhsina, Sousse, Tunisie</p>
+    <p><strong>Téléphone :</strong> +216 [22213339]</p>
+    <p><strong>Email :</strong> [nakouaanourhen94@gmail.com]</p>
+    <p><strong>LinkedIn :</strong> <a href="#">Lien vers ton profil</a></p>
+  </div>
+
+  <div class="section">
+    <h2>Profil professionnel</h2>
+    <p>Étudiante en sciences infirmières passionnée par la microbiologie, l’immunologie et les maladies infectieuses. Dotée d’une solide capacité d’analyse clinique et d’un esprit méthodique, je combine rigueur scientifique et sens du soin.</p>
+  </div>
+
+  <div class="section">
+    <h2>Formation</h2>
+    <ul>
+      <li><strong>Licence en Sciences Infirmières</strong> – Université de Sousse (2025 – 2028)</li>
+      <li><strong>Baccalauréat scientifique</strong> – Lycée [Nourhen], obtenu en 2025</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Expériences</h2>
+    <ul>
+      <li><strong>Stage hospitalier – Service Infectiologie</strong> (2025)  
+        <br>Participation à la prise en charge de patients atteints de maladies infectieuses et application des protocoles d’hygiène hospitalière.
+      </li>
+      <li><strong>Stage – Service de soins intensifs</strong> (2028)  
+        <br>Surveillance clinique, assistance aux procédures médicales et gestion des urgences.
+      </li>
+    </ul>
+  </div>
+
+  <div class="sciences exprimentale">
+    <h2>Compétences</h2>
+    <ul>
+      <li>Raisonnement clinique et analyse de cas complexes</li>
+      <li>Prélèvements biologiques et gestion du matériel stérile</li>
+      <li>Recherche documentaire et rédaction scientifique</li>
+      <li>Langues : Français (courant), Anglais (professionnel), Arabe (maternelle)</li>
+    </ul>
+  </div>
+
+  <div class="sciences exprimentale">
+    <h2>Centres d’intérêt</h2>
+    <ul>
+      <li>Microbiologie et immunologie</li>
+      <li>Philosophie et histoire du nursing</li>
+      <li>Études de cas cliniques multidisciplinaires</li>
+      <li>Lecture scientifique et vulgarisation médicale</li>
+    </ul>
+  </div>
+
+</body>
+</html>
